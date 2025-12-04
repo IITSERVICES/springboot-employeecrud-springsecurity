@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Error Page</title>
+</head>
+<body>
+
+<h2 style="color:red;">Error Occurred</h2>
+
+<p th:text="'Message: ' + ${errorMessage}"></p>
+
+</body>
+</html>
